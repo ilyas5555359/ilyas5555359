@@ -44,4 +44,3 @@ I focus on combining theoretical knowledge with practical implementation through
 
 - Location: Casablanca, Morocco
 - GitHub: [ilyas5555359](https://github.com/ilyas5555359)
-- LinkedIn: [Ilyas EL HAROUGUI](www.linkedin.com/in/ilyas-el-harougui-5687a63b2)
