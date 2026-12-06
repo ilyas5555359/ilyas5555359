@@ -1,6 +1,6 @@
 # Ilyas El Harougui
 
-4th Computer Science Engineering student at EMSI, passionate about Data Science, Big Data.
+4th year Computer Science Engineering student at EMSI, passionate about Data Science, Big Data.
 
 ## About
 
